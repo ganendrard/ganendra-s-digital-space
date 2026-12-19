@@ -5,7 +5,7 @@ const experiences = [
   {
     icon: BookOpen,
     org: "SMP Labschool Ciracas",
-    role: "Guru PKM (Praktik Kegiatan Mengajar) / Intern",
+    role: "Guru PKM (Praktek Keterampilan Mengajar)",
     period: "Juli 2026 – November 2026",
     location: "Jakarta, Indonesia",
     points: [

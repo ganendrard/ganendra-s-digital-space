@@ -13,7 +13,7 @@ const AboutSection = () => {
             <div className="glass-card p-6 sm:p-8">
               <p className="text-muted-foreground leading-relaxed mb-4 sm:mb-6 text-sm sm:text-base">
                 Mahasiswa aktif Pendidikan Teknik Informatika dan Komputer Universitas Negeri Jakarta 
-                semester 6 dengan <span className="text-foreground font-semibold">IPK 3.84</span>. 
+                semester 6 dengan <span className="text-foreground font-semibold">IPK 3.86</span>. 
                 Berpengalaman dalam memimpin koordinasi tim sebagai Ketua Departemen Rohani dan Sosial 
                 di BEMP PTIK dan Wakil Ketua Umum RISMAF.
               </p>
@@ -48,7 +48,7 @@ const AboutSection = () => {
                         <MapPin size={12} className="sm:w-3.5 sm:h-3.5" /> DKI Jakarta
                       </span>
                     </div>
-                    <p className="mt-2 text-xs sm:text-sm font-medium">IPK: 3.84</p>
+                    <p className="mt-2 text-xs sm:text-sm font-medium">IPK: 3.86 / 4.00</p>
                   </div>
                 </div>
               </div>
@@ -69,6 +69,7 @@ const AboutSection = () => {
                         <MapPin size={12} className="sm:w-3.5 sm:h-3.5" /> DKI Jakarta
                       </span>
                     </div>
+                    <p className="mt-2 text-xs sm:text-sm font-medium">Nilai akhir: 89.10 / 100.00</p>
                   </div>
                 </div>
               </div>
@@ -84,9 +85,9 @@ const AboutSection = () => {
                 <p className="text-primary/80 text-xs sm:text-sm mb-2 sm:mb-3">Ketua Departemen Rohani dan Sosial</p>
                 <p className="text-xs sm:text-sm text-muted-foreground mb-2 sm:mb-3">Maret 2025 – Februari 2026</p>
                 <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
-                  Bekerja sama dengan 4 staff departemen untuk menjalankan 4 Non-Program Kerja 
-                  Departemen Rohani dan Sosial meliputi aksi sosial, pengabdian masyarakat, 
-                  pembagian takjil pada bulan Ramadan, dan kegiatan kerohanian lingkungan kampus.
+                  Bekerja sama dengan 4 staff departemen untuk menjalankan 4 non-program kerja 
+                  yang mencakup aksi sosial, pengabdian masyarakat, pembagian takjil Ramadan, 
+                  serta kegiatan sosial dan kerohanian di lingkungan kampus.
                 </p>
               </div>
 
@@ -95,18 +96,16 @@ const AboutSection = () => {
                 <p className="text-primary/80 text-xs sm:text-sm mb-2 sm:mb-3">Staff Departemen Rohani dan Sosial</p>
                 <p className="text-xs sm:text-sm text-muted-foreground mb-2 sm:mb-3">Februari 2024 – Januari 2025</p>
                 <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
-                  Program yang dirancang dengan penekanan pada manajemen keuangan yang efisien dan 
-                  transparan, memastikan tidak ada dana yang tidak digunakan dengan tepat, dengan 
-                  tujuan utama menciptakan lingkungan kampus yang bersih, sehat, dan nyaman melalui 
-                  Program Kerja <span className="font-semibold text-foreground">BERSIH</span> dan 
-                  pengelolaan dana yang tepat.
+                  Mengelola non-program kerja <span className="font-semibold text-foreground">BERSIH</span>
+                  (Berita Informasi Seputar Sosial dan Rohani), berupa konten sosial, kerohanian, dan
+                  psikologis yang disajikan sebagai poster atau flyer di Instagram BEMP PTIK.
                 </p>
               </div>
 
               <div className="glass-card p-4 sm:p-6 hover:border-foreground/30 transition-colors">
                 <h4 className="font-semibold text-base sm:text-lg mb-2">RISMAF</h4>
                 <p className="text-primary/80 text-xs sm:text-sm mb-2 sm:mb-3">Wakil Ketua Umum</p>
-                <p className="text-xs sm:text-sm text-muted-foreground mb-2 sm:mb-3">April 2023 – Mei 2026</p>
+                <p className="text-xs sm:text-sm text-muted-foreground mb-2 sm:mb-3">September 2023 – Mei 2026</p>
                 <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
                   Membantu Ketua umum dalam menjalankan program kerja organisasi, serta bertanggung 
                   jawab mengawasi kinerja divisi tertentu dan mewakili/menggantikan ketua umum jika 

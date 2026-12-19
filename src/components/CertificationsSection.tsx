@@ -37,6 +37,24 @@ const certifications = [
     date: "November 2025",
     link: "https://drive.google.com/file/d/1N6inz90A6XIyTVGuZvVSGiI6S66-Ky43/view",
   },
+  {
+    title: "Artificial Intelligence Fundamentals",
+    issuer: "IBM",
+    date: "Mei 2026",
+    link: "https://www.credly.com/badges/a78124e9-c65e-43aa-b9cb-98618189cd0b",
+  },
+  {
+    title: "AI Mini Camp led by Dicoding",
+    issuer: "Dicoding Indonesia",
+    date: "Juni 2026",
+    link: "https://drive.google.com/file/d/1Kfib6TrZVdQV9PngNl7HKgllt_5HAWFT/view?usp=sharing",
+  },
+  {
+    title: "Badan Ekraf Digital Talent",
+    issuer: "Kementerian Ekonomi Kreatif",
+    date: "Juli 2026",
+    link: "https://drive.google.com/file/d/1x0QDOdCGjorezm8aLOCpiYfhfAOgkcyV/view?usp=sharing",
+  },
 ];
 
 const CertificationsSection = () => {

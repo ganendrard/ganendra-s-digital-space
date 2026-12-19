@@ -135,7 +135,7 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <p className="text-xs sm:text-sm text-muted-foreground">Lokasi</p>
-                    <p className="font-medium text-sm sm:text-base">Jakarta Timur, DKI Jakarta</p>
+                    <p className="font-medium text-sm sm:text-base">Jakarta Timur, DKI Jakarta 13840</p>
                   </div>
                 </div>
               </div>

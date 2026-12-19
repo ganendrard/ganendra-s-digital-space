@@ -5,6 +5,7 @@ const hardSkills = [
   "CSS3",
   "JavaScript",
   "React JS",
+  "TypeScript",
   "Python",
   "Data Processing",
   "Data Visualization",
@@ -16,22 +17,19 @@ const softSkills = [
   "Adaptability",
   "Analytical Thinking",
   "Leadership",
-  "Teamwork",
-  "Communication",
 ];
 
 const tools = [
-  "Microsoft Office",
+  "Microsoft Office (Word, Excel)",
   "VS Code",
-  "Figma",
+  "Figma / Figcraft",
   "Canva",
   "Google Colab",
-  "Git/GitHub",
 ];
 
 const languages = [
-  { name: "Indonesia", level: "Native", percentage: 100 },
-  { name: "English", level: "Pasif", percentage: 60 },
+  { name: "Indonesia", level: "Native" },
+  { name: "English", level: "Pasif" },
 ];
 
 const SkillsSection = () => {
@@ -102,19 +100,11 @@ const SkillsSection = () => {
                 </div>
                 <h3 className="text-lg sm:text-xl font-serif font-semibold">Bahasa</h3>
               </div>
-              <div className="space-y-3 sm:space-y-4">
+              <div className="grid grid-cols-1 gap-3 sm:gap-4">
                 {languages.map((lang) => (
-                  <div key={lang.name}>
-                    <div className="flex justify-between mb-1.5 sm:mb-2">
-                      <span className="text-xs sm:text-sm font-medium">{lang.name}</span>
-                      <span className="text-xs sm:text-sm text-muted-foreground">{lang.level}</span>
-                    </div>
-                    <div className="h-1.5 sm:h-2 bg-secondary rounded-full overflow-hidden">
-                      <div
-                        className="h-full bg-foreground/80 rounded-full transition-all duration-1000"
-                        style={{ width: `${lang.percentage}%` }}
-                      />
-                    </div>
+                  <div key={lang.name} className="flex items-center justify-between gap-4 rounded-lg border border-border/50 bg-secondary/50 px-4 py-3">
+                    <span className="text-sm font-medium">{lang.name}</span>
+                    <span className="text-sm text-muted-foreground">{lang.level}</span>
                   </div>
                 ))}
               </div>
